@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Milad 👋🏻
 
-<!--
-**m11ad/m11ad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Full-Stack Developer | Data Analyst | Aspiring AI Engineer**
 
-Here are some ideas to get you started:
+I'm a software engineer with 10+ years of experience building web applications, APIs, and software solutions. Interested in AI engineering, LLM applications, open-source software, and exploring the intersection of technology and human thinking.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently Learning
+LangGraph, building AI agents, LLM orchestration, and vector databases.
+
+### 👯 Looking to Collaborate On
+Open-source projects, AI-powered applications, and interesting software engineering ideas.
+
+### 🤔 Looking for Help With
+Exploring the AI engineering ecosystem and building better LLM-powered applications.
+
+### 💬 Ask Me About
+Full-stack development, Python, Django, Laravel, React, APIs, wordpress, Hugo and AI applications.
+
+### ✍️ Beyond Code
+
+- [**milad.codes**](https://milad.codes/)
+  Writing about technology, software engineering, and AI.
+
+- [**Perhaps Podcast**](https://open.spotify.com/show/3kFZZsiS9VBfXfx3J2GCPw)
+  An ongoing exploration of philosophy, human nature, and existential questions.
+
+### 📫 Find Me Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/yekmil/)
+- [Personal Website](https://milad.codes/)
+- [Portfolio](https://takinsoft.ir)
+- [Spotify](https://open.spotify.com/show/3kFZZsiS9VBfXfx3J2GCPw)
