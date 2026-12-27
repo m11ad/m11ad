@@ -76,13 +76,5 @@
 <a href="https://asana.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Asana-F06A6A?style=for-the-badge&logo=asana&logoColor=white" alt="Asana"></a>
 <a href="https://docs.github.com/en/rest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub_API-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub API"></a>
 
-**Productivity & Creative Tools**
-
-<a href="https://www.microsoft.com/microsoft-365/excel" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"></a>
-<a href="https://workspace.google.com/products/sheets/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets"></a>
-<a href="https://www.adobe.com/products/photoshop.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop"></a>
-<a href="https://www.adobe.com/products/audition.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Audition-9999FF?style=for-the-badge&logo=adobeaudition&logoColor=white" alt="Adobe Audition"></a>
-<a href="https://www.adobe.com/products/premiere.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white" alt="Adobe Premiere Pro"></a>
-
 ### 📫 Find Me
 <a href="https://milad.codes" target="_blank" rel="noopener noreferrer">✍️ Blog</a> · <a href="https://www.linkedin.com/in/yekmil/" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a> · <a href="https://takinsoft.ir" target="_blank" rel="noopener noreferrer">🛠️ Portfolio</a> · <a href="https://open.spotify.com/show/3kFZZsiS9VBfXfx3J2GCPw" target="_blank" rel="noopener noreferrer">Podcast 🎙️</a>
