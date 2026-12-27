@@ -49,6 +49,8 @@
 <a href="https://www.r-project.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R"></a>
 
 <a href="https://cloud.google.com/bigquery" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery"></a>
+<a href="https://www.postgresql.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"></a>
+<a href="https://www.sqlite.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"></a>
 <a href="https://www.mysql.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"></a>
 <a href="https://www.microsoft.com/sql-server" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"></a>
 <a href="https://platform.openai.com/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"></a>
@@ -56,11 +58,7 @@
 **AI & LLM Development**
 
 <a href="https://platform.openai.com/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API"></a>
-<a href="https://openrouter.ai/docs" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge&logo=openrouter&logoColor=white" alt="OpenRouter"></a>
 <a href="https://www.sqlite.org/docs.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"></a>
-<a href="https://www.promptingguide.ai/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Prompt_Engineering-6A5ACD?style=for-the-badge" alt="Prompt Engineering"></a>
-<a href="https://platform.openai.com/docs/guides/function-calling" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LLM_Tool_Calling-555555?style=for-the-badge" alt="LLM Tool Calling"></a>
-<a href="https://platform.openai.com/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LLM_Integration-555555?style=for-the-badge" alt="LLM Integration"></a>
 
 **DevOps, Monitoring & Developer Tools**
 
@@ -90,8 +88,6 @@
 
 **Currently Learning**
 
-<a href="https://www.pinecone.io/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Pinecone_(Learning)-000000?style=for-the-badge&logo=pinecone&logoColor=white" alt="Pinecone (Learning)"></a>
-<a href="https://www.pinecone.io/learn/retrieval-augmented-generation/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/RAG_(Learning)-555555?style=for-the-badge" alt="RAG (Learning)"></a>
 
 ### 📫 Find Me
 <a href="https://milad.codes" target="_blank" rel="noopener noreferrer">✍️ Blog</a> · <a href="https://www.linkedin.com/in/yekmil/" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a> · <a href="https://takinsoft.ir" target="_blank" rel="noopener noreferrer">🛠️ Portfolio</a> · <a href="https://open.spotify.com/show/3kFZZsiS9VBfXfx3J2GCPw" target="_blank" rel="noopener noreferrer">Podcast 🎙️</a>
