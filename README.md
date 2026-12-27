@@ -1,32 +1,16 @@
-# Hello World, I'm Milad 👋🏻
+# Hi, I'm Milad 👋
 
-**Software Engineer | Full-Stack Developer | Data Analyst | Aspiring AI Engineer**
+**Software Engineer | Full-Stack Developer | AI Engineer**
 
-I'm a software engineer with 10+ years of experience building web applications, APIs, and software solutions. Interested in AI engineering, LLM applications, open-source software, and exploring the intersection of technology and human thinking.
+Software engineer with 10+ years of experience building web applications, APIs, and data-driven solutions. Focused on full-stack development and practical AI/LLM applications.
 
-### 🌱 Currently Learning
-LangGraph, building AI agents, LLM orchestration, and vector databases.
+### Languages
+Python · JavaScript · TypeScript · PHP · SQL · HTML · CSS
 
-### 👯 Looking to Collaborate On
-Open-source projects, AI-powered applications, and interesting software engineering ideas.
+### Frameworks & Tools
+React · Django · FastAPI · Laravel · Node.js · Docker · Git · SQLite · PostgreSQL · OpenAI API · LangChain · Pinecone
 
-### 🤔 Looking for Help With
-Exploring the AI engineering ecosystem and building better LLM-powered applications.
+### Find Me
+[Website](https://milad.codes) · [LinkedIn](https://www.linkedin.com/in/yekmil/) · [Portfolio](https://takinsoft.ir)
 
-### 💬 Ask Me About
-Full-stack development, Python, Django, Laravel, React, APIs, wordpress, Hugo and AI applications.
-
-### ✍️ Beyond Code
-
-- [**milad.codes**](https://milad.codes/)
-  Writing about technology, software engineering, and AI.
-
-- [**Perhaps Podcast**](https://open.spotify.com/show/3kFZZsiS9VBfXfx3J2GCPw)
-  An ongoing exploration of philosophy, human nature, and existential questions.
-
-### 📫 Find Me Elsewhere
-
-- [LinkedIn](https://www.linkedin.com/in/yekmil/)
-- [Personal Website](https://milad.codes/)
-- [Portfolio](https://takinsoft.ir)
-- [Spotify](https://open.spotify.com/show/3kFZZsiS9VBfXfx3J2GCPw)
+[Perhaps Podcast](https://open.spotify.com/show/3kFZZsiS9VBfXfx3J2GCPw)
