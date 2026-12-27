@@ -56,10 +56,6 @@
 <a href="https://platform.openai.com/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"></a>
 <a href="https://platform.openai.com/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API"></a>
 
-**AI & LLM Development**
-
-<a href="https://www.sqlite.org/docs.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"></a>
-
 **DevOps, Monitoring & Developer Tools**
 
 <a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a>
