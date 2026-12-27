@@ -46,7 +46,7 @@
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
 [![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)](https://cloud.google.com/bigquery)
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![GaussDB](https://img.shields.io/badge/GaussDB-CC0000?style=for-the-badge&logo= Huawei&logoColor=white)](https://www.huaweicloud.com/intl/en-us/product/gaussdb.html)
+[![GaussDB](https://img.shields.io/badge/GaussDB-CC0000?style=for-the-badge&logo=huawei&logoColor=white)](https://www.huaweicloud.com/intl/en-us/product/gaussdb.html)
 [![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)](https://platform.openai.com/docs/)
 
 **DevOps, Monitoring & Developer Tools**
