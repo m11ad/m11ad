@@ -54,10 +54,10 @@
 <a href="https://www.mysql.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"></a>
 <a href="https://www.microsoft.com/sql-server" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"></a>
 <a href="https://platform.openai.com/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"></a>
+<a href="https://platform.openai.com/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API"></a>
 
 **AI & LLM Development**
 
-<a href="https://platform.openai.com/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API"></a>
 <a href="https://www.sqlite.org/docs.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"></a>
 
 **DevOps, Monitoring & Developer Tools**
@@ -75,8 +75,6 @@
 <a href="https://www.atlassian.com/software/jira" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"></a>
 <a href="https://asana.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Asana-F06A6A?style=for-the-badge&logo=asana&logoColor=white" alt="Asana"></a>
 <a href="https://docs.github.com/en/rest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub_API-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub API"></a>
-<a href="https://docs.github.com/en/apps" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub_Apps-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Apps"></a>
-<a href="https://systemd.io/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/systemd-333333?style=for-the-badge&logo=linux&logoColor=white" alt="systemd"></a>
 
 **Productivity & Creative Tools**
 
@@ -85,9 +83,6 @@
 <a href="https://www.adobe.com/products/photoshop.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop"></a>
 <a href="https://www.adobe.com/products/audition.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Audition-9999FF?style=for-the-badge&logo=adobeaudition&logoColor=white" alt="Adobe Audition"></a>
 <a href="https://www.adobe.com/products/premiere.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white" alt="Adobe Premiere Pro"></a>
-
-**Currently Learning**
-
 
 ### 📫 Find Me
 <a href="https://milad.codes" target="_blank" rel="noopener noreferrer">✍️ Blog</a> · <a href="https://www.linkedin.com/in/yekmil/" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a> · <a href="https://takinsoft.ir" target="_blank" rel="noopener noreferrer">🛠️ Portfolio</a> · <a href="https://open.spotify.com/show/3kFZZsiS9VBfXfx3J2GCPw" target="_blank" rel="noopener noreferrer">Podcast 🎙️</a>
